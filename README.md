@@ -94,3 +94,8 @@ límite de uso de la IA. Volvé a intentar más tarde» y ofrece el botón **Rei
 ### Vista móvil a 375 px
 
 ![Catálogo de Studio Ghibli a 375 px con los filtros apilados y una película por fila](./capturas/movil.png)
+
+## Enlaces del proyecto
+
+- [Ver la aplicación en Firebase](https://ghibli-vue-tp2.web.app)
+- [Ver el código fuente en GitHub](https://github.com/biamarinthya/ghibli-vue-tp2)
